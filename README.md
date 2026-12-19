@@ -74,7 +74,7 @@ I have a solid grasp of **ML fundamentals** and I'm training toward becoming a *
 <td width="50%" valign="top">
 
 ### 🛒 [Tech Nest](https://github.com/marwan-gharib/tech-nest)
-**Full-stack e-commerce.** Flutter app + [PHP API](https://github.com/marwan-gharib/tech-nest-backend) + [admin panel](https://github.com/marwan-gharib/tech-nest-admin). 500+ tests, FCM deep links, CI/CD.<br>
+**Full-stack e-commerce.** Flutter app + [PHP API](https://github.com/marwan-gharib/tech-nest-backend) + [admin panel](https://github.com/marwan-gharib/tech-nest-admin). Thoroughly tested (unit, widget and integration testing), with FCM deep links and CI/CD.<br>
 `Flutter` `Cubit` `PHP` `MySQL`
 
 </td>
@@ -109,7 +109,7 @@ I have a solid grasp of **ML fundamentals** and I'm training toward becoming a *
 
 - 🏛️ **Architecture first.** Feature-first Clean Architecture; the domain layer is pure Dart.
 - 🚫 **No silent failures.** A typed `ApiResult<T>` pipeline carries every error to the UI.
-- ✅ **Tested like it ships.** 500+ tests and CI before a build reaches testers.
+- ✅ **Tested like it ships.** Unit, widget and integration testing plus CI before a build reaches testers.
 - 🌍 **Built for real users.** Arabic RTL and English, push notifications, offline-first.
 
 ## 📊 GitHub analytics
@@ -120,8 +120,6 @@ I have a solid grasp of **ML fundamentals** and I'm training toward becoming a *
 <a href="https://github.com/marwan-gharib"><img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marwan-gharib&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=6"></a>
 
 <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=marwan-gharib&theme=tokyonight&hide_border=true&background=0d1117">
-
-<img alt="Contribution calendar" width="100%" src="https://ghchart.rshah.org/54C5F8/marwan-gharib">
 
 </div>
 
