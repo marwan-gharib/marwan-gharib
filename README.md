@@ -121,7 +121,7 @@ I have a solid grasp of **ML fundamentals** and I'm training toward becoming a *
 
 <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=marwan-gharib&theme=tokyonight&hide_border=true&background=0d1117">
 
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=marwan-gharib&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true">
+<img alt="Contribution calendar" width="100%" src="https://ghchart.rshah.org/54C5F8/marwan-gharib">
 
 </div>
 
